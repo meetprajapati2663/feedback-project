@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h2><i class="fa-solid fa-comment"></i> Feedback Form</h2>
+
+        <form id="feedbackForm">
+
+            <div class="input-group">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="name" placeholder="Full Name">
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="email" placeholder="Email">
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-calendar"></i>
+                <select id="event">
+                    <option value="">Select Event</option>
+                    <option>Webinar</option>
+                    <option>Workshop</option>
+                    <option>Meetup</option>
+                </select>
+            </div>
+
+            <div class="rating">
+                <label>Rating:</label>
+                <label><input type="radio" name="rating" value="1">1</label>
+                <label><input type="radio" name="rating" value="2">2</label>
+                <label><input type="radio" name="rating" value="3">3</label>
+                <label><input type="radio" name="rating" value="4">4</label>
+                <label><input type="radio" name="rating" value="5">5</label>
+            </div>
+
+            <textarea id="comments" placeholder="Write your feedback..."></textarea>
+
+            <button type="submit">
+                <i class="fa-solid fa-paper-plane"></i> Submit Feedback
+            </button>
+
+        </form>
+
+        <a href="view.html" class="link-btn">
+            <i class="fa-solid fa-eye"></i> View Feedback
+        </a>
+    </div>
+</div>
+
+<!-- Success Popup -->
+<div id="popup" class="popup">
+    <i class="fa-solid fa-check"></i> Feedback submitted successfully
+</div>
+
+<script type="module" src="js/form.js"></script>
+</body>
+</html>
